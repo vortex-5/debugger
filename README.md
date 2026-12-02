@@ -1,4 +1,4 @@
-# Debugger
+# Debugger (Game)
 
 Debugger was originally featured as the People's Choice Silver game at the Toronto Game Jam 2008 (Theme Cheese)
 
